@@ -1,0 +1,5 @@
+argparse==1.4.0
+pathlib==1.0.1
+pandas==2.3.3
+python==3.14.3
+openpyxl
